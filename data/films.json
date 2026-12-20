@@ -2,6 +2,18 @@
   "items": [
     {
       "source": "letterboxd",
+      "sourceId": "avengers-doomsday",
+      "title": "Avengers: Doomsday, 2026 - ★★½",
+      "year": 2026,
+      "url": "https://letterboxd.com/gutts_1520/film/avengers-doomsday/",
+      "loggedAt": "Mon, 21 Dec 2026 02:57:33 +1300",
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "feedDescription": "Watched on Sunday December 20, 2026.",
+      "watchlist": false,
+      "kindLabel": "LETTERBOXD"
+    },
+    {
+      "source": "letterboxd",
       "sourceId": "im-game-2026",
       "title": "I'm Game, 2026 - ★★★½",
       "year": 2026,
@@ -110,18 +122,6 @@
     },
     {
       "source": "letterboxd",
-      "sourceId": "greenland-2-migration",
-      "title": "Greenland 2: Migration, 2026 - ★★★",
-      "year": 2026,
-      "url": "https://letterboxd.com/gutts_1520/film/greenland-2-migration/",
-      "loggedAt": "Thu, 22 Oct 2026 05:16:26 +1300",
-      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/5/5/3/8/2/755382-greenland-2-migration-0-600-0-900-crop.jpg?v=c6c6a8303f",
-      "feedDescription": "Watched on Tuesday October 20, 2026.",
-      "watchlist": false,
-      "kindLabel": "LETTERBOXD"
-    },
-    {
-      "source": "letterboxd",
       "sourceId": "the-definitive-timeline-of-marvel",
       "title": "The Definitive Timeline of Marvel",
       "url": "https://letterboxd.com/gutts_1520/list/the-definitive-timeline-of-marvel/",
@@ -137,6 +137,18 @@
       "url": "https://letterboxd.com/gutts_1520/list/top-500-of-all-time-2/",
       "loggedAt": "Sat, 5 Sep 2026 00:41:08 +1200",
       "feedDescription": "A curated, non-definitive collection of 500 essential films spanning film history, iconic blockbusters, world cinema, indie gems, documentaries, and cult classics. Designed as a comprehensive bucket list for film lovers of all tastes.       The Godfather       The Godfather Part II       The Dark Knight       Schindler&#039;s List       12 Angry Men       Pulp Fiction       The Lord of the Rings: The Return of the King       The Good, the Bad and the Ugly       Fight Club       Forrest Gump       ...plus 490 more.  View the full list on Letterboxd .",
+      "watchlist": false,
+      "kindLabel": "LETTERBOXD"
+    },
+    {
+      "source": "letterboxd",
+      "sourceId": "greenland-2-migration",
+      "title": "Greenland 2: Migration, 2026 - ★★★",
+      "year": 2026,
+      "url": "https://letterboxd.com/gutts_1520/film/greenland-2-migration/",
+      "loggedAt": "Thu, 22 Oct 2026 05:16:26 +1300",
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/5/5/3/8/2/755382-greenland-2-migration-0-600-0-900-crop.jpg?v=c6c6a8303f",
+      "feedDescription": "Watched on Tuesday October 20, 2026.",
       "watchlist": false,
       "kindLabel": "LETTERBOXD"
     },
@@ -10960,20 +10972,6 @@
     },
     {
       "source": "letterboxd",
-      "sourceId": "avengers-doomsday",
-      "title": "Avengers: Doomsday",
-      "year": 2026,
-      "url": "https://letterboxd.com/film/avengers-doomsday/",
-      "watchlist": true,
-      "kindLabel": "WATCHLIST",
-      "tmdbId": 1003596,
-      "tmdbPosterPath": "/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
-      "tmdbTitle": "Avengers: Doomsday",
-      "tmdbReleaseDate": "2026-12-16"
-    },
-    {
-      "source": "letterboxd",
       "sourceId": "harry-potter-and-the-half-blood-prince",
       "title": "Harry Potter and the Half-Blood Prince",
       "year": 2009,
@@ -11157,6 +11155,6 @@
       "description": "Films that simply weren't for you. No need to pretend otherwise."
     }
   ],
-  "lastSyncedAt": "2026-12-20T12:12:11+00:00",
+  "lastSyncedAt": "2026-12-20T17:19:24+00:00",
   "lastImportedAt": "2026-10-14T15:00:13+00:00"
 }
