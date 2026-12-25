@@ -511,6 +511,23 @@
       "episodes": 220,
       "format": "TV",
       "kindLabel": "ANILIST"
+    },
+    {
+      "source": "anilist",
+      "sourceId": 177709,
+      "anilistEntryId": 620352446,
+      "title": "SAKAMOTO DAYS",
+      "nativeTitle": "SAKAMOTO DAYS",
+      "year": 2025,
+      "url": "https://anilist.co/anime/177709",
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177709-e5Qx6RlsBgD5.png",
+      "status": "Current",
+      "statusCode": "CURRENT",
+      "score": 0,
+      "progress": 5,
+      "episodes": 11,
+      "format": "ONA",
+      "kindLabel": "ANILIST"
     }
   ],
   "watchlist": [
@@ -565,5 +582,5 @@
       "kindLabel": "ANILIST"
     }
   ],
-  "lastSyncedAt": "2026-12-25T13:43:36+00:00"
+  "lastSyncedAt": "2026-12-25T22:52:51+00:00"
 }
