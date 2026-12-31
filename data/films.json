@@ -2,6 +2,23 @@
   "items": [
     {
       "source": "letterboxd",
+      "sourceId": "1",
+      "title": "Project Hail Mary, 2026 - ★★★★★",
+      "year": 2026,
+      "url": "https://letterboxd.com/gutts_1520/film/project-hail-mary/1/",
+      "loggedAt": "Fri, 1 Jan 2027 08:40:01 +1300",
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/1/1/2/8/8/611288-project-hail-mary-0-600-0-900-crop.jpg?v=ac31b6ec03",
+      "feedDescription": "A New yr rewatch, that really worth it 💯...",
+      "watchlist": false,
+      "kindLabel": "LETTERBOXD",
+      "tmdbId": 285783,
+      "tmdbPosterPath": "/tiESRqurrZwAC0hpERogOsBhjeg.jpg",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/tiESRqurrZwAC0hpERogOsBhjeg.jpg",
+      "tmdbTitle": "The Walk",
+      "tmdbReleaseDate": "2015-09-30"
+    },
+    {
+      "source": "letterboxd",
       "sourceId": "ramayana-rise-of-a-legend",
       "title": "Ramayana: Rise of a Legend, 2026 - ★★★",
       "year": 2026,
@@ -110,18 +127,6 @@
     },
     {
       "source": "letterboxd",
-      "sourceId": "dark-web-cicada-3301",
-      "title": "Dark Web: Cicada 3301, 2021 - ★★★",
-      "year": 2021,
-      "url": "https://letterboxd.com/gutts_1520/film/dark-web-cicada-3301/",
-      "loggedAt": "Wed, 4 Nov 2026 04:33:28 +1300",
-      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/0/9/5/8/2/709582-dark-web-cicada-3301-0-600-0-900-crop.jpg?v=62f8ad4899",
-      "feedDescription": "Watched on Tuesday November 3, 2026.",
-      "watchlist": false,
-      "kindLabel": "LETTERBOXD"
-    },
-    {
-      "source": "letterboxd",
       "sourceId": "the-definitive-timeline-of-marvel",
       "title": "The Definitive Timeline of Marvel",
       "url": "https://letterboxd.com/gutts_1520/list/the-definitive-timeline-of-marvel/",
@@ -137,6 +142,18 @@
       "url": "https://letterboxd.com/gutts_1520/list/top-500-of-all-time-2/",
       "loggedAt": "Sat, 5 Sep 2026 00:41:08 +1200",
       "feedDescription": "A curated, non-definitive collection of 500 essential films spanning film history, iconic blockbusters, world cinema, indie gems, documentaries, and cult classics. Designed as a comprehensive bucket list for film lovers of all tastes.       The Godfather       The Godfather Part II       The Dark Knight       Schindler&#039;s List       12 Angry Men       Pulp Fiction       The Lord of the Rings: The Return of the King       The Good, the Bad and the Ugly       Fight Club       Forrest Gump       ...plus 490 more.  View the full list on Letterboxd .",
+      "watchlist": false,
+      "kindLabel": "LETTERBOXD"
+    },
+    {
+      "source": "letterboxd",
+      "sourceId": "dark-web-cicada-3301",
+      "title": "Dark Web: Cicada 3301, 2021 - ★★★",
+      "year": 2021,
+      "url": "https://letterboxd.com/gutts_1520/film/dark-web-cicada-3301/",
+      "loggedAt": "Wed, 4 Nov 2026 04:33:28 +1300",
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/0/9/5/8/2/709582-dark-web-cicada-3301-0-600-0-900-crop.jpg?v=62f8ad4899",
+      "feedDescription": "Watched on Tuesday November 3, 2026.",
       "watchlist": false,
       "kindLabel": "LETTERBOXD"
     },
@@ -279,23 +296,6 @@
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/nrVloCa2hCFOztRF1DZU2jnWIiQ.jpg",
       "tmdbTitle": "96",
       "tmdbReleaseDate": "2018-10-04"
-    },
-    {
-      "source": "letterboxd",
-      "sourceId": "1",
-      "title": "The Walk, 2015 - ★★★",
-      "year": 2015,
-      "url": "https://letterboxd.com/gutts_1520/film/the-walk-2015/1/",
-      "loggedAt": "Tue, 6 Oct 2026 08:13:39 +1300",
-      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/1/1/1/0/0/211100-the-walk-0-600-0-900-crop.jpg?v=a79d0073af",
-      "feedDescription": "Watched on Monday October 5, 2026.",
-      "watchlist": false,
-      "kindLabel": "LETTERBOXD",
-      "tmdbId": 285783,
-      "tmdbPosterPath": "/tiESRqurrZwAC0hpERogOsBhjeg.jpg",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w500/tiESRqurrZwAC0hpERogOsBhjeg.jpg",
-      "tmdbTitle": "The Walk",
-      "tmdbReleaseDate": "2015-09-30"
     },
     {
       "source": "letterboxd",
@@ -11179,6 +11179,6 @@
       "description": "Films that simply weren't for you. No need to pretend otherwise."
     }
   ],
-  "lastSyncedAt": "2026-12-31T06:17:25+00:00",
+  "lastSyncedAt": "2026-12-31T19:48:48+00:00",
   "lastImportedAt": "2026-10-14T15:00:13+00:00"
 }
