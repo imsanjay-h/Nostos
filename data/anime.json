@@ -597,7 +597,23 @@
       "episodes": 1,
       "format": "MOVIE",
       "kindLabel": "ANILIST"
+    },
+    {
+      "source": "anilist",
+      "sourceId": 21,
+      "anilistEntryId": 622529645,
+      "title": "ONE PIECE",
+      "nativeTitle": "ONE PIECE",
+      "year": 1999,
+      "url": "https://anilist.co/anime/21",
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+      "status": "Planning",
+      "statusCode": "PLANNING",
+      "score": 0,
+      "progress": 4,
+      "format": "TV",
+      "kindLabel": "ANILIST"
     }
   ],
-  "lastSyncedAt": "2027-01-01T06:50:59+00:00"
+  "lastSyncedAt": "2027-01-01T19:50:28+00:00"
 }
